@@ -3,9 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36414.22 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArchLife", "ArchLife.csproj", "{3B3C8FFE-C9C8-4B62-970C-0E9225335708}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArchLife", "src\ArchLife.csproj", "{3B3C8FFE-C9C8-4B62-970C-0E9225335708}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArchLife.Tests", "..\ArchLife.Tests\ArchLife.Tests.csproj", "{98A1EFAC-4C2F-4D6A-87CA-C99E8DB3FA65}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArchLife.Tests", "tests\ArchLife.Tests.csproj", "{98A1EFAC-4C2F-4D6A-87CA-C99E8DB3FA65}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
